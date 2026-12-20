@@ -1,0 +1,10 @@
+{
+  "description": "Explora dos páginas diseñadas para presentar información y facilitar la navegación de forma clara y sencilla.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

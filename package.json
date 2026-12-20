@@ -1,5 +1,5 @@
 {
-  "name": "figma-make-app",
+  "name": "estadisticas-de-progresos",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "format": "oxfmt"
+    "format": "oxfmt",
+    "start": "vite"
   },
   "dependencies": {
     "papaparse": "^5.7.2",
@@ -26,5 +27,8 @@
     "tailwindcss": "^4.0.0",
     "typescript": "^5.7.0",
     "vite": "^8.1.7"
+  },
+  "engines": {
+    "node": ">=22.12.0"
   }
 }
